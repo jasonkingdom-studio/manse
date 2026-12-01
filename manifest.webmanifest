@@ -1,0 +1,30 @@
+{
+ "name": "JASON KINGDOM 만세력 · 사주 · 토정비결",
+ "short_name": "만세력",
+ "description": "사주팔자, 대운, 토정비결 144괘, 혈액형, 궁합을 인터넷 없이 보는 앱",
+ "lang": "ko",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#0f1b3d",
+ "theme_color": "#0f1b3d",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
